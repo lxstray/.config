@@ -1,0 +1,69 @@
+2025-11-19T23:30:46 exception: Failed to read from file: Is a directory
+2025-11-19T23:30:46 update: added /what_we_did_in_the_desert.mp3
+2025-11-19T23:34:17 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-11-19T23:34:17 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-11-19T23:34:17 player: played "what_we_did_in_the_desert.mp3"
+2025-11-19T23:36:42 exception: Failed to read from file: Is a directory
+2025-11-19T23:38:58 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-11-19T23:39:43 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-11-19T23:39:43 player: played "what_we_did_in_the_desert.mp3"
+2025-11-19T23:40:01 exception: Failed to read from file: Is a directory
+2025-11-19T23:42:17 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-11-19T23:44:47 player: played "what_we_did_in_the_desert.mp3"
+2025-11-19T23:46:46 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-11-19T23:50:40 player: played "what_we_did_in_the_desert.mp3"
+2025-11-19T23:52:39 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-11-20T00:01:57 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-11-20T00:04:24 player: played "what_we_did_in_the_desert.mp3"
+2025-11-20T00:06:24 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-11-20T00:18:19 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-11-20T00:20:46 player: played "what_we_did_in_the_desert.mp3"
+2025-11-20T00:22:46 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-11-20T01:09:05 exception: Failed to read from file: Is a directory
+2025-11-20T01:11:23 exception: Failed to read from file: Is a directory
+2025-11-20T01:31:34 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-11-20T01:32:01 exception: Failed to read from file: Is a directory
+2025-11-20T01:40:45 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-11-20T01:43:13 player: played "what_we_did_in_the_desert.mp3"
+2025-11-20T01:45:13 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-11-20T01:48:16 player: played "what_we_did_in_the_desert.mp3"
+2025-11-20T01:50:16 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-11-20T01:54:18 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-11-20T01:54:18 player: played "what_we_did_in_the_desert.mp3"
+2025-11-20T01:54:44 exception: Failed to read from file: Is a directory
+2025-11-20T03:50:45 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-11-20T03:53:46 player: played "what_we_did_in_the_desert.mp3"
+2025-11-20T03:54:56 player: played "what_we_did_in_the_desert.mp3"
+2025-11-20T03:55:10 player: played "what_we_did_in_the_desert.mp3"
+2025-11-20T03:55:46 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-11-20T03:57:24 player: played "what_we_did_in_the_desert.mp3"
+2025-11-20T03:59:12 player: played "what_we_did_in_the_desert.mp3"
+2025-11-20T03:59:16 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-11-20T05:52:01 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-11-20T05:52:29 exception: Failed to read from file: Is a directory
+2025-11-20T05:57:18 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-11-20T05:57:45 exception: Failed to read from file: Is a directory
+2025-11-20T06:00:10 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-11-20T06:00:35 exception: Failed to read from file: Is a directory
+2025-11-20T06:02:09 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-11-21T04:18:05 exception: Failed to read from file: Is a directory
+2025-11-22T03:13:13 exception: Failed to read from file: Is a directory
+2025-11-22T03:15:05 player: played "what_we_did_in_the_desert.mp3"
+2025-11-22T03:16:17 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-11-22T05:22:19 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-11-22T13:57:09 exception: Failed to read from file: Is a directory
+2025-11-22T15:22:10 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-11-23T15:44:56 exception: Failed to read from file: Is a directory
+2025-11-23T16:35:25 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-11-24T07:32:39 exception: Failed to read from file: Is a directory
+2025-11-24T05:45:22 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-11-24T15:31:10 exception: Failed to read from file: Is a directory
+2025-11-24T18:53:59 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-11-24T21:02:36 exception: Failed to read from file: Is a directory
+2025-11-24T23:37:23 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-11-27T00:02:16 exception: Failed to read from file: Is a directory
+2025-11-27T05:42:05 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-11-28T07:07:09 exception: Failed to read from file: Is a directory
+2025-11-28T04:58:29 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-11-28T18:07:23 exception: Failed to read from file: Is a directory
+2025-11-28T18:46:22 exception: Failed to commit /home/mikita/.config/mpd/state: File exists

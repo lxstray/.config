@@ -1,0 +1,24 @@
+info_begin
+format: 2
+mpd_version: 0.24.5
+fs_charset: UTF-8
+tag: Artist
+tag: Album
+tag: Title
+tag: Track
+tag: Name
+tag: Genre
+tag: Date
+tag: Composer
+tag: Performer
+tag: Disc
+info_end
+song_begin: what_we_did_in_the_desert.mp3
+Time: 267.331
+Artist: eightiesheadachetape - Topic
+Title: what we did in the desert
+Album: converto.io
+Format: 44100:16:2
+mtime: 1763561800
+added: 1763562646
+song_end
