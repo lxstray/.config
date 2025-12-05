@@ -25,6 +25,8 @@ in
     "net.ipv4.ip_default_ttl" = 65;
   };
 
+  programs.nix-ld.enable = true;
+
 #  virtualisation.docker = {
 #    enable = true;
 #    enableOnBoot = true;

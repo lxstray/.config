@@ -67,3 +67,29 @@
 2025-11-28T04:58:29 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
 2025-11-28T18:07:23 exception: Failed to read from file: Is a directory
 2025-11-28T18:46:22 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-12-03T01:17:19 exception: Failed to read from file: Is a directory
+2025-12-03T01:17:19 exception: inotify_add_watch("/home/mikita/music") failed: No such file or directory
+2025-12-03T02:54:36 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-12-03T03:49:19 exception: Failed to read from file: Is a directory
+2025-12-03T03:49:19 exception: inotify_add_watch("/home/mikita/music") failed: No such file or directory
+2025-12-03T04:19:07 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-12-03T04:19:30 exception: Failed to read from file: Is a directory
+2025-12-03T04:19:30 exception: inotify_add_watch("/home/mikita/music") failed: No such file or directory
+2025-12-03T06:04:24 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-12-03T17:48:00 exception: Failed to read from file: Is a directory
+2025-12-03T17:48:00 exception: inotify_add_watch("/home/mikita/music") failed: No such file or directory
+2025-12-03T17:49:32 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-12-03T17:50:06 exception: Failed to read from file: Is a directory
+2025-12-03T17:50:06 exception: inotify_add_watch("/home/mikita/music") failed: No such file or directory
+2025-12-03T21:31:43 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-12-05T00:02:26 exception: Failed to read from file: Is a directory
+2025-12-05T00:02:26 exception: inotify_add_watch("/home/mikita/music") failed: No such file or directory
+2025-12-05T05:55:16 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-12-05T14:00:41 exception: Failed to read from file: Is a directory
+2025-12-05T14:00:41 exception: inotify_add_watch("/home/mikita/music") failed: No such file or directory
+2025-12-05T14:35:09 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-12-05T17:04:47 exception: Failed to read from file: Is a directory
+2025-12-05T17:04:47 exception: inotify_add_watch("/home/mikita/music") failed: No such file or directory
+2025-12-05T18:47:59 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-12-06T06:47:25 exception: Failed to read from file: Is a directory
+2025-12-06T06:47:25 exception: inotify_add_watch("/home/mikita/music") failed: No such file or directory

@@ -19,7 +19,6 @@ with pkgs; [
   skim
   hyprpaper
   quickshell
-#  nodejs
   rmpc
   mpd
   ffmpeg
@@ -29,12 +28,19 @@ with pkgs; [
   brightnessctl
   mpv
   hyprshot
+  hyprcursor
+  nwg-look
   go
   inputs.silentSDDM.packages.${pkgs.system}.default
   inputs.silentSDDM.packages.${pkgs.system}.default.test
-  protonup-ng
-  lutris
+#  protonup-ng
+#  lutris
   p7zip
   nodejs_24
-  lazygit
+#  lazygit
+  unzip
+  dotnet-sdk_10
+  gcc
+  telegram-desktop
+  obsidian
 ]
