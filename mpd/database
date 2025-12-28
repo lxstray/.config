@@ -1,6 +1,6 @@
 info_begin
 format: 2
-mpd_version: 0.24.5
+mpd_version: 0.24.6
 fs_charset: UTF-8
 tag: Artist
 tag: Album
@@ -13,12 +13,75 @@ tag: Composer
 tag: Performer
 tag: Disc
 info_end
-song_begin: what_we_did_in_the_desert.mp3
-Time: 267.331
-Artist: eightiesheadachetape - Topic
-Title: what we did in the desert
-Album: converto.io
-Format: 44100:16:2
-mtime: 1763561800
-added: 1763562646
+song_begin: Cult Member - Topic_-_U Weren't Here I Really Miss You.m4a
+Time: 160.201
+Artist: Cult Member - Topic
+Title: U Weren't Here I Really Miss You
+Format: 48000:f:2
+mtime: 1764963752
+added: 1764963759
+song_end
+song_begin: Hugeloud _-_Glitchkiss(feat. CNQR).m4a
+Time: 194.915
+Artist: Hugeloud 
+Title: Glitchkiss(feat. CNQR)
+Format: 48000:f:2
+mtime: 1764964015
+added: 1764964025
+song_end
+song_begin: Nervepitch - Topic_-_Stitches.m4a
+Time: 224.42000000000002
+Artist: Nervepitch - Topic
+Title: Stitches
+Format: 48000:f:2
+mtime: 1764963466
+added: 1764963482
+song_end
+song_begin: Pinkpantheress_-_Break It Off (Bonus).m4a
+Time: 96.14
+Artist: Pinkpantheress
+Title: Break It Off (Bonus)
+Format: 48000:f:2
+mtime: 1764963678
+added: 1764963686
+song_end
+song_begin: revy_-_Dispatch (Original Soundtrack) _ Episode 6 - Radio (Dance Scene Song).m4a
+Time: 192.442
+Artist: revy
+Title: Dispatch (Original Soundtrack) | Episode 6 - Radio (Dance Scene Song)
+Format: 48000:f:2
+mtime: 1764963743
+added: 1764963750
+song_end
+song_begin: Willix_-_FM'92(Slowed).m4a
+Time: 149.83100000000002
+Artist: Willix
+Title: FM'92(Slowed)
+Format: 48000:f:2
+mtime: 1764963886
+added: 1764963895
+song_end
+song_begin: Джон Гарик_-_Брикин-Брикин.m4a
+Time: 139.041
+Artist: Джон Гарик
+Title: Брикин-Брикин
+Format: 44100:f:2
+mtime: 1765302728
+added: 1765302739
+song_end
+song_begin: Темный принц_-_овердоз (Romantic edition).m4a
+Time: 91.482
+Artist: Темный принц
+Title: овердоз (Romantic edition)
+Format: 48000:f:2
+mtime: 1764962687
+added: 1764962940
+song_end
+song_begin: ТРАВМА and Лали_-_ТРАВМА, Лали – На одной частоте (Lyric Video).m4a
+Time: 126.087
+Artist: ТРАВМА and Лали
+Title: ТРАВМА, Лали – На одной частоте (Lyric Video)
+Format: 48000:f:2
+mtime: 1764963474
+added: 1764963482
 song_end

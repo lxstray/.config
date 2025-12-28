@@ -27,14 +27,14 @@ in
 
   programs.nix-ld.enable = true;
 
-#  virtualisation.docker = {
-#    enable = true;
-#    enableOnBoot = true;
-#    rootless = {
-#      enable = true;
-#      setSocketVariable = true;
-#    };
-#  };
+  #virtualisation.docker = {
+  #  enable = true;
+  #  enableOnBoot = true;
+  #  rootless = {
+  #    enable = true;
+  #    setSocketVariable = true;
+  #  };
+  #};
 
 #  programs.nix-ld.enable = true;
   
@@ -55,17 +55,6 @@ in
       };
     };
   };
-
-
-#    theme = sddm-theme.pname;
-#      extraPackages = sddm-theme.propagatedBuildInputs;
-#      settings = {
-#        General = {
-#          GreeterEnvironment = "QML2_IMPORT_PATH=${sddm-theme}/share/sddm/themes/${sddm-theme.pname}/components/,QT_IM_MODULE=qtvirtualkeyboard";
-#          InputMethod = "qtvirtualkeyboard";
-#        };
-#      };
-
 
 
 
@@ -101,8 +90,11 @@ in
 
 
   
+ # programs.fish.enable = true;
+ # users.defaultUserShell = pkgs.fish;
   programs.zsh.enable = true;
   users.defaultUserShell = pkgs.zsh;
+
 
   users.users.mikita = {
     isNormalUser = true;

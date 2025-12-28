@@ -33,8 +33,8 @@ with pkgs; [
   go
   inputs.silentSDDM.packages.${pkgs.system}.default
   inputs.silentSDDM.packages.${pkgs.system}.default.test
-#  protonup-ng
-#  lutris
+  protonup-ng
+  lutris
   p7zip
   nodejs_24
 #  lazygit
@@ -43,4 +43,14 @@ with pkgs; [
   gcc
   telegram-desktop
   obsidian
+  prismlauncher
+  qbittorrent
+  inputs.caelestia-shell.packages.${pkgs.system}.with-cli
+  fish
+  eza
+  starship
+  spotify
+  rar
+#  docker-compose
+  discord
 ]

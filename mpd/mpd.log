@@ -93,3 +93,581 @@
 2025-12-05T18:47:59 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
 2025-12-06T06:47:25 exception: Failed to read from file: Is a directory
 2025-12-06T06:47:25 exception: inotify_add_watch("/home/mikita/music") failed: No such file or directory
+2025-12-06T04:26:01 exception: Failed to decode "/home/mikita/music/what_we_did_in_the_desert.mp3"; Failed to open "/home/mikita/music/what_we_did_in_the_desert.mp3": No such file or directory
+2025-12-06T04:26:01 player: played "what_we_did_in_the_desert.mp3"
+2025-12-06T04:26:05 exception: Failed to decode "/home/mikita/music/what_we_did_in_the_desert.mp3"; Failed to open "/home/mikita/music/what_we_did_in_the_desert.mp3": No such file or directory
+2025-12-06T04:26:05 player: played "what_we_did_in_the_desert.mp3"
+2025-12-06T04:26:06 exception: Failed to decode "/home/mikita/music/what_we_did_in_the_desert.mp3"; Failed to open "/home/mikita/music/what_we_did_in_the_desert.mp3": No such file or directory
+2025-12-06T04:26:06 player: played "what_we_did_in_the_desert.mp3"
+2025-12-06T04:26:07 exception: Failed to decode "/home/mikita/music/what_we_did_in_the_desert.mp3"; Failed to open "/home/mikita/music/what_we_did_in_the_desert.mp3": No such file or directory
+2025-12-06T04:26:07 player: played "what_we_did_in_the_desert.mp3"
+2025-12-06T04:26:07 exception: Failed to decode "/home/mikita/music/what_we_did_in_the_desert.mp3"; Failed to open "/home/mikita/music/what_we_did_in_the_desert.mp3": No such file or directory
+2025-12-06T04:26:07 player: played "what_we_did_in_the_desert.mp3"
+2025-12-06T04:26:09 exception: Failed to decode "/home/mikita/music/what_we_did_in_the_desert.mp3"; Failed to open "/home/mikita/music/what_we_did_in_the_desert.mp3": No such file or directory
+2025-12-06T04:26:09 player: played "what_we_did_in_the_desert.mp3"
+2025-12-06T04:27:30 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-12-06T04:27:36 exception: Failed to read from file: Is a directory
+2025-12-06T04:29:00 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:29:00 update: added /Темный принц_-_овердоз (Romantic edition).m4a
+2025-12-06T04:29:00 update: removing what_we_did_in_the_desert.mp3
+2025-12-06T04:29:03 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:29:03 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-06T04:30:08 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:30:08 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:30:35 player: played "Темный принц_-_овердоз (Romantic edition).m4a"
+2025-12-06T04:31:03 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-12-06T04:31:26 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:31:26 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-06T04:31:26 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:31:26 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:31:28 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:31:28 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-06T04:31:31 player: played "Темный принц_-_овердоз (Romantic edition).m4a"
+2025-12-06T04:32:46 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:32:46 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-06T04:33:03 player: played "Темный принц_-_овердоз (Romantic edition).m4a"
+2025-12-06T04:33:26 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-12-06T04:34:17 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:34:17 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-06T04:34:34 player: played "Темный принц_-_овердоз (Romantic edition).m4a"
+2025-12-06T04:35:49 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:35:49 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-06T04:36:06 player: played "Темный принц_-_овердоз (Romantic edition).m4a"
+2025-12-06T04:36:34 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-12-06T04:37:16 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:37:16 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-06T04:37:37 player: played "Темный принц_-_овердоз (Romantic edition).m4a"
+2025-12-06T04:38:02 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:38:02 update: added /ТРАВМА and Лали_-_ТРАВМА, Лали – На одной частоте (Lyric Video).m4a
+2025-12-06T04:38:02 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:38:02 update: added /Nervepitch - Topic_-_Stitches.m4a
+2025-12-06T04:38:47 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:38:47 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-06T04:39:09 player: played "Темный принц_-_овердоз (Romantic edition).m4a"
+2025-12-06T04:39:35 player: played "Темный принц_-_овердоз (Romantic edition).m4a"
+2025-12-06T04:39:35 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:39:35 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-06T04:39:37 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:39:37 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:39:37 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-12-06T04:40:32 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:40:32 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-06T04:40:32 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:40:32 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:41:26 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:41:26 update: added /Pinkpantheress_-_Break It Off (Bonus).m4a
+2025-12-06T04:42:17 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:42:17 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-06T04:42:30 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:42:30 update: added /revy_-_Dispatch (Original Soundtrack) _ Episode 6 - Radio (Dance Scene Song).m4a
+2025-12-06T04:42:32 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-12-06T04:42:37 player: played "ТРАВМА and Лали_-_ТРАВМА, Лали – На одной частоте (Lyric Video).m4a"
+2025-12-06T04:42:37 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:42:37 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:42:39 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:42:39 update: added /Cult Member - Topic_-_U Weren't Here I Really Miss You.m4a
+2025-12-06T04:43:42 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:43:42 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-06T04:43:42 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:43:42 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:43:43 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-06T04:43:43 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-06T04:43:58 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:43:58 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:44:06 player: played "ТРАВМА and Лали_-_ТРАВМА, Лали – На одной частоте (Lyric Video).m4a"
+2025-12-06T04:44:06 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:44:06 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-06T04:44:07 player: played "Cult Member - Topic_-_U Weren't Here I Really Miss You.m4a"
+2025-12-06T04:44:07 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:44:07 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-06T04:44:07 player: played "Nervepitch - Topic_-_Stitches.m4a"
+2025-12-06T04:44:07 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:44:07 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-06T04:44:08 player: played "Pinkpantheress_-_Break It Off (Bonus).m4a"
+2025-12-06T04:44:08 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:44:08 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-06T04:44:08 player: played "revy_-_Dispatch (Original Soundtrack) _ Episode 6 - Radio (Dance Scene Song).m4a"
+2025-12-06T04:44:08 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:44:08 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-06T04:44:09 player: played "Темный принц_-_овердоз (Romantic edition).m4a"
+2025-12-06T04:44:09 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:44:09 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-06T04:44:09 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:44:09 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:44:11 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:44:11 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-06T04:44:11 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:44:11 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:44:37 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-12-06T04:44:55 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:44:55 update: added /Willix_-_FM'92(Slowed).m4a
+2025-12-06T04:47:05 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:47:05 update: added /Hugeloud _-_Glitchkiss(feat. CNQR).m4a
+2025-12-06T04:47:15 player: played "Cult Member - Topic_-_U Weren't Here I Really Miss You.m4a"
+2025-12-06T04:47:15 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:47:15 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-06T04:47:16 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:47:17 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:47:22 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:47:22 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-06T04:47:22 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:47:22 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:47:23 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:47:23 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-06T04:47:23 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:47:23 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:47:23 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:47:23 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-06T04:47:23 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:47:23 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:47:24 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:47:24 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-06T04:47:24 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:47:24 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:47:24 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:47:24 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-06T04:47:24 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:47:24 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:47:25 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:47:25 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-06T04:47:25 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:47:25 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:47:25 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:47:25 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:47:25 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:47:25 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-06T04:47:25 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:47:25 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:47:25 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:47:25 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-06T04:47:26 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:47:26 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:47:27 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:47:27 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-06T04:47:27 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:47:27 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:47:28 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:47:28 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-06T04:47:28 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:47:28 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:47:28 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-06T04:47:29 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:47:29 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-06T04:47:29 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:47:29 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:49:15 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-12-06T04:50:21 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:50:21 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-06T04:50:21 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:50:21 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:51:29 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:51:29 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-06T04:51:47 player: played "Cult Member - Topic_-_U Weren't Here I Really Miss You.m4a"
+2025-12-06T04:51:47 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:51:47 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:52:21 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-12-06T04:52:54 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:52:54 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-06T04:52:54 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:52:54 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:54:54 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-12-06T04:55:43 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:55:43 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-06T04:55:43 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:55:43 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:56:58 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:56:58 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-06T04:57:18 player: played "Pinkpantheress_-_Break It Off (Bonus).m4a"
+2025-12-06T04:57:18 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:57:18 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T04:57:43 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-12-06T05:00:13 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T05:00:13 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-06T05:00:31 player: played "revy_-_Dispatch (Original Soundtrack) _ Episode 6 - Radio (Dance Scene Song).m4a"
+2025-12-06T05:00:31 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T05:00:31 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T05:00:31 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T05:00:31 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T05:02:31 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-12-06T05:02:40 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T05:02:40 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-06T05:03:00 player: played "Willix_-_FM'92(Slowed).m4a"
+2025-12-06T05:03:01 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T05:03:01 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T05:03:06 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T05:03:06 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-06T05:03:06 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T05:03:06 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T05:05:01 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-12-06T05:05:12 player: played "ТРАВМА and Лали_-_ТРАВМА, Лали – На одной частоте (Lyric Video).m4a"
+2025-12-06T05:06:33 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T05:06:33 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-06T05:06:33 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T05:06:33 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T05:07:12 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-12-06T05:08:52 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T05:08:52 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-06T05:09:12 player: played "Cult Member - Topic_-_U Weren't Here I Really Miss You.m4a"
+2025-12-06T05:09:12 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T05:09:12 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T05:11:12 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-12-06T05:11:59 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T05:11:59 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-06T05:11:59 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T05:11:59 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T05:12:00 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T05:12:00 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-06T05:12:00 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T05:12:00 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T05:13:59 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-12-06T05:14:20 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T05:14:20 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-06T05:14:30 output: Failed to play on "PipeWire native output" (pipewire): connection error
+2025-12-06T05:14:30 exception: Failed to open audio output
+2025-12-06T16:33:47 exception: Failed to read from file: Is a directory
+2025-12-06T16:35:19 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T16:35:19 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-06T16:35:19 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T16:35:19 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T16:37:15 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-12-06T16:37:33 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T16:37:33 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-06T16:37:33 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T16:37:33 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T16:39:33 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-12-06T16:40:28 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T16:40:28 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-06T16:40:47 player: played "Hugeloud _-_Glitchkiss(feat. CNQR).m4a"
+2025-12-06T16:40:47 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T16:40:47 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T16:40:53 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T16:40:53 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-06T16:40:53 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T16:40:53 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T16:40:54 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T16:40:54 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-06T16:40:54 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T16:40:54 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T16:42:47 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-12-06T16:43:39 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T16:43:39 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-06T16:43:39 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T16:43:39 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T16:43:48 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T16:43:48 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-06T16:43:48 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T16:43:48 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T16:43:49 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T16:43:49 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-06T16:43:49 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T16:43:49 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T16:43:50 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T16:43:50 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-06T16:43:50 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T16:43:50 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T16:43:51 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T16:43:51 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-06T16:43:51 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T16:43:51 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T16:43:52 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T16:43:52 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-06T16:43:53 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T16:43:53 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T16:43:54 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T16:43:54 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-06T16:43:54 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T16:43:54 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T16:43:55 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T16:43:55 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-06T16:43:55 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T16:43:55 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T16:43:55 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T16:43:55 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T16:45:39 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-12-06T16:46:05 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T16:46:05 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-06T16:46:24 player: played "Willix_-_FM'92(Slowed).m4a"
+2025-12-06T16:46:24 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T16:46:24 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T16:47:39 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T16:47:39 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-06T16:47:56 player: played "Темный принц_-_овердоз (Romantic edition).m4a"
+2025-12-06T16:47:56 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T16:47:56 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-06T16:48:25 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-12-06T19:22:16 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-12-06T19:22:16 player: played "ТРАВМА and Лали_-_ТРАВМА, Лали – На одной частоте (Lyric Video).m4a"
+2025-12-08T05:40:53 exception: Failed to read from file: Is a directory
+2025-12-08T05:42:14 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-12-08T15:27:34 exception: Failed to read from file: Is a directory
+2025-12-09T05:47:40 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-12-09T14:18:32 exception: Failed to read from file: Is a directory
+2025-12-09T15:01:10 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-12-09T17:44:13 exception: Failed to read from file: Is a directory
+2025-12-09T21:57:30 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-12-09T23:30:05 exception: Failed to read from file: Is a directory
+2025-12-10T02:52:19 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:52:19 update: added /Джон Гарик_-_Брикин-Брикин.m4a
+2025-12-10T02:52:29 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:52:29 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:52:29 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:52:37 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:52:37 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-10T02:52:38 player: played "Джон Гарик_-_Брикин-Брикин.m4a"
+2025-12-10T02:52:39 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:52:39 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:52:41 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:52:42 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:52:42 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:52:45 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:52:45 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-10T02:52:48 player: played "Джон Гарик_-_Брикин-Брикин.m4a"
+2025-12-10T02:52:48 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:52:48 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:52:51 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:52:52 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:52:52 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:52:54 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:52:54 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-10T02:52:57 player: played "Джон Гарик_-_Брикин-Брикин.m4a"
+2025-12-10T02:52:57 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:52:57 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:52:59 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:52:59 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:52:59 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:54:29 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-12-10T02:54:54 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:54:54 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-10T02:55:17 player: played "Джон Гарик_-_Брикин-Брикин.m4a"
+2025-12-10T02:55:18 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:55:18 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:55:26 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:55:26 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:55:26 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:55:33 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:55:33 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-10T02:55:33 player: played "Джон Гарик_-_Брикин-Брикин.m4a"
+2025-12-10T02:55:34 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:55:34 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:55:42 player: played "Темный принц_-_овердоз (Romantic edition).m4a"
+2025-12-10T02:55:44 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:55:45 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:55:45 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:55:49 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:55:49 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-10T02:55:51 player: played "Джон Гарик_-_Брикин-Брикин.m4a"
+2025-12-10T02:55:52 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:55:52 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:55:55 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:55:56 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:55:56 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:56:02 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:56:02 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-10T02:56:03 player: played "Джон Гарик_-_Брикин-Брикин.m4a"
+2025-12-10T02:56:04 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:56:04 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:56:07 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:56:07 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:56:07 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:56:10 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:56:10 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-10T02:56:11 player: played "Джон Гарик_-_Брикин-Брикин.m4a"
+2025-12-10T02:56:12 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:56:12 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:56:15 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:56:16 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:56:16 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:57:18 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-12-10T02:57:33 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:57:33 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:57:36 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:57:36 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:57:36 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:57:36 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:57:37 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:57:37 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:57:40 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:57:40 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:58:11 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:58:11 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-10T02:58:34 player: played "Джон Гарик_-_Брикин-Брикин.m4a"
+2025-12-10T02:58:35 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:58:35 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:58:38 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:58:38 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:58:48 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:58:48 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:58:48 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:58:54 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:58:54 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-10T02:58:57 player: played "Джон Гарик_-_Брикин-Брикин.m4a"
+2025-12-10T02:58:58 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:58:58 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:59:01 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:59:01 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-10T02:59:01 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:59:01 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:59:02 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:59:02 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-10T02:59:05 player: played "ТРАВМА and Лали_-_ТРАВМА, Лали – На одной частоте (Lyric Video).m4a"
+2025-12-10T02:59:05 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:59:05 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:59:24 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:59:24 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:59:28 player: played "Cult Member - Topic_-_U Weren't Here I Really Miss You.m4a"
+2025-12-10T02:59:32 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:59:32 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:59:32 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:59:38 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:59:40 player: played "Джон Гарик_-_Брикин-Брикин.m4a"
+2025-12-10T02:59:50 player: played "Джон Гарик_-_Брикин-Брикин.m4a"
+2025-12-10T02:59:50 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:59:50 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-10T02:59:51 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T02:59:51 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T03:00:12 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T03:00:12 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-10T03:00:14 player: played "Pinkpantheress_-_Break It Off (Bonus).m4a"
+2025-12-10T03:00:16 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T03:00:16 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T03:00:16 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T03:00:20 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T03:00:26 player: played "Джон Гарик_-_Брикин-Брикин.m4a"
+2025-12-10T03:00:35 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-12-10T03:03:11 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-12-10T03:55:03 player: played "Джон Гарик_-_Брикин-Брикин.m4a"
+2025-12-10T03:55:05 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T03:55:05 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T03:55:05 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T03:55:10 pipewire_output: Decoder is too slow; playing silence to avoid xrun
+2025-12-10T03:56:30 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-12-10T05:38:04 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T05:38:04 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-10T05:39:16 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-12-10T06:00:40 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-12-10T06:00:40 player: played "Джон Гарик_-_Брикин-Брикин.m4a"
+2025-12-10T17:19:53 exception: Failed to read from file: Is a directory
+2025-12-11T02:48:15 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-11T02:48:15 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-11T02:48:16 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-11T02:48:16 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-11T02:48:22 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-11T02:48:22 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-11T02:48:22 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-11T02:48:22 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-11T02:48:32 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-11T02:48:32 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-11T02:48:32 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-11T02:48:32 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-11T02:48:36 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-11T02:48:36 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-11T02:48:36 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-11T02:48:36 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-11T02:48:40 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-11T02:48:40 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-11T02:48:41 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-11T02:48:41 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-11T02:48:45 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-11T02:48:45 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-11T02:48:45 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-11T02:48:45 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-11T02:48:45 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-11T02:48:45 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-11T02:48:55 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-11T02:48:55 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-11T02:48:55 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-11T02:49:01 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-11T02:49:01 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-11T02:49:01 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-11T02:49:01 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-11T02:49:05 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-11T02:49:05 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-11T02:49:05 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-11T02:49:05 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-11T02:50:15 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-12-11T05:54:47 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-12-11T05:54:47 player: played "ТРАВМА and Лали_-_ТРАВМА, Лали – На одной частоте (Lyric Video).m4a"
+2025-12-11T19:24:26 exception: Failed to read from file: Is a directory
+2025-12-12T01:13:12 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-12-12T17:13:07 exception: Failed to read from file: Is a directory
+2025-12-12T18:37:42 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-12-12T21:05:28 exception: Failed to read from file: Is a directory
+2025-12-12T22:58:12 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-12T22:58:13 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-12T22:58:13 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-12T23:00:12 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-12-12T23:03:43 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-12-12T23:06:26 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-12-12T23:18:33 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-12-12T23:22:39 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-12-13T05:15:25 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-12-13T05:15:25 player: played "Джон Гарик_-_Брикин-Брикин.m4a"
+2025-12-13T14:00:51 exception: Failed to read from file: Is a directory
+2025-12-13T15:05:40 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-12-14T19:44:30 exception: Failed to read from file: Is a directory
+2025-12-15T01:47:44 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-12-16T05:16:07 exception: Failed to read from file: Is a directory
+2025-12-16T05:23:41 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-12-16T19:16:08 exception: Failed to read from file: Is a directory
+2025-12-17T05:29:23 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-12-17T17:29:40 exception: Failed to read from file: Is a directory
+2025-12-17T18:51:13 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-12-19T03:14:18 exception: Failed to read from file: Is a directory
+2025-12-19T00:23:34 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-12-22T17:12:13 exception: Failed to read from file: Is a directory
+2025-12-22T17:21:49 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-12-24T18:41:09 exception: Failed to read from file: Is a directory
+2025-12-24T15:59:34 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-12-24T16:00:05 exception: Failed to read from file: Is a directory
+2025-12-24T16:10:22 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-12-24T16:10:45 exception: Failed to read from file: Is a directory
+2025-12-24T16:41:53 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-12-24T20:26:13 exception: Failed to read from file: Is a directory
+2025-12-24T20:26:29 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-24T20:26:29 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-24T20:26:30 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-24T20:26:30 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-24T20:26:33 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-24T20:26:33 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-24T20:26:33 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-24T20:26:33 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-24T20:27:41 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-24T20:27:41 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-24T20:27:41 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-24T20:27:41 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-24T20:27:42 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-24T20:27:42 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-24T20:27:42 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-24T20:27:42 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-24T20:27:43 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-24T20:27:43 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-24T20:27:43 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-24T20:27:43 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-24T20:27:48 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-24T20:27:48 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-24T20:27:48 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-24T20:27:48 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-24T20:27:52 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-24T20:27:52 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-24T20:27:52 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-24T20:27:52 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-24T20:27:55 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-24T20:27:55 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-24T20:27:55 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-24T20:27:55 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-24T20:27:55 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-24T20:27:55 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-24T20:27:59 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-24T20:27:59 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-24T20:27:59 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-24T20:28:02 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-24T20:28:02 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-24T20:28:02 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-24T20:28:02 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-24T20:28:08 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-24T20:28:08 ffmpeg/aac: Could not update timestamps for skipped samples.
+2025-12-24T20:28:08 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-24T20:28:08 ffmpeg/mov,mp4,m4a,3gp,3g2,mj2: stream 0, timescale not set
+2025-12-24T20:28:29 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
+2025-12-24T20:29:55 player: played "ТРАВМА and Лали_-_ТРАВМА, Лали – На одной частоте (Lyric Video).m4a"
+2025-12-24T20:31:55 exception: Failed to commit /home/mikita/.config/mpd/state: File exists
