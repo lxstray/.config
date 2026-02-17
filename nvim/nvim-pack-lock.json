@@ -16,6 +16,14 @@
       "rev": "bb764a57b349ad3e8d5e7d8855b0c6104e2cc17c",
       "src": "https://github.com/echasnovski/mini.pick"
     },
+    "neo-tree.nvim": {
+      "rev": "1bd82358e516e3043796e207e64f50a11574af6e",
+      "src": "https://github.com/nvim-neo-tree/neo-tree.nvim"
+    },
+    "nui.nvim": {
+      "rev": "de740991c12411b663994b2860f1a4fd0937c130",
+      "src": "https://github.com/MunifTanjim/nui.nvim"
+    },
     "nvim-lspconfig": {
       "rev": "a9b2fb560c4ab22c10728fd5149dbd7b62aa4f69",
       "src": "https://github.com/neovim/nvim-lspconfig"

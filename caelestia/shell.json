@@ -1,0 +1,14 @@
+{
+  "general": {
+    "idle": {
+      "lockBeforeSleep": false,
+      "inhibitWhenAudio": true,
+      "timeouts": []
+    }
+  },
+  "bar": {
+        "status": {
+            "showBattery": true
+        }
+    }
+}

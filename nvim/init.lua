@@ -7,6 +7,8 @@ vim.opt.shiftwidth = 2
 vim.opt.winborder = "rounded"
 vim.opt.laststatus = 3
 vim.opt.showmode = false
+vim.opt.fillchars = vim.opt.fillchars + { vert = " " }
+
 
 -- pakcs
 vim.pack.add({
@@ -21,6 +23,8 @@ vim.pack.add({
 	{ src = "https://github.com/nvim-tree/nvim-web-devicons" },
 	{ src = "https://github.com/nvim-telescope/telescope.nvim" },
 	{ src = "https://github.com/nvim-lua/plenary.nvim" },
+	{ src = "https://github.com/nvim-neo-tree/neo-tree.nvim" },
+	{ src = "https://github.com/MunifTanjim/nui.nvim" },
 })
 
 require "mini.pick".setup()
@@ -98,6 +102,15 @@ require('lualine').setup({
       inactive_winbar = {},
       extensions = {}
 })
+
+require("neo-tree").setup({
+  filesystem = {
+    window = {
+      width = 30,  
+    },
+  },
+})
+
 
 -- remaps
 vim.g.mapleader = " "

@@ -11,6 +11,10 @@ in
       ./hardware-configuration.nix
     ];
 
+  boot.kernelPackages = pkgs.linuxPackages_latest;
+  boot.kernelModules = [
+    "ntsync"
+  ];
   boot.loader.systemd-boot.enable = true;
   boot.loader.efi.canTouchEfiVariables = true;
 
@@ -27,14 +31,25 @@ in
 
   programs.nix-ld.enable = true;
 
-  #virtualisation.docker = {
-  #  enable = true;
-  #  enableOnBoot = true;
-  #  rootless = {
-  #    enable = true;
-  #    setSocketVariable = true;
-  #  };
-  #};
+  services.upower.enable = true;
+
+  services.power-profiles-daemon.enable = true;
+
+  services.flatpak.enable = true;
+
+  services.cloudflare-warp = {
+    enable = true;
+  };
+  systemd.user.services.warp-taskbar.wantedBy = [ "graphical.target" ];
+
+  virtualisation.docker = {
+    enable = true;
+    enableOnBoot = false;
+    rootless = {
+      enable = true;
+      setSocketVariable = true;
+    };
+  };
 
 #  programs.nix-ld.enable = true;
   
@@ -87,7 +102,11 @@ in
   programs.steam.gamescopeSession.enable = true;
   programs.gamemode.enable = true;
 
-
+  fileSystems."/home/mikita/games" = {
+    device = "/dev/disk/by-uuid/f3d973ec-6c0c-46e3-bb69-66ef28fe9b90";
+    fsType = "ext4";
+    options = [ "noatime" ];
+  };
 
   
  # programs.fish.enable = true;
@@ -112,6 +131,13 @@ in
     HYPRSHOT_DIR = "/home/mikita/screenshots/";
     XDG_PICTURES_DIR = "/home/mikita/screenshots/";
   };
+
+  swapDevices = [
+  {
+    device = "/swapfile";
+    size = 16384;       
+  }
+];
 
 }
 

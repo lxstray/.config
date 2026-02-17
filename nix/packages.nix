@@ -35,6 +35,7 @@ with pkgs; [
   inputs.silentSDDM.packages.${pkgs.system}.default.test
   protonup-ng
   lutris
+  mangohud
   p7zip
   nodejs_24
 #  lazygit
@@ -51,6 +52,23 @@ with pkgs; [
   starship
   spotify
   rar
-#  docker-compose
+  docker-compose
   discord
+  upower
+  nautilus
+  file-roller
+  qt6.qtbase
+  qt6.qtdeclarative
+  vulkan-tools
+  pkgs.gnome-themes-extra
+  catppuccin-gtk
+  xdg-desktop-portal-gtk
+  xdg-desktop-portal-hyprland
+  gnome-tweaks
+  cloudflare-warp
+  wine
+  libreoffice
+  amberol
+#  inputs.helium.packages.${pkgs.system}.default
+  localsend
 ]
